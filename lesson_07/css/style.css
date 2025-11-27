@@ -1,0 +1,231 @@
+@import url(reset.css);
+@import url(fonts.css);
+
+body {
+  font-family: 'LatoRegular', serif;
+  font-size: 14px;
+}
+.title {
+  padding: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  background-color: rgb(5, 97, 26);
+  color: #fff;
+}
+
+.rools {
+  margin-bottom: 30px;
+}
+
+.rools .subtitle {
+  padding: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: rgb(5, 55, 10);
+  background-color: rgb(158, 188, 174);
+  border: gray 1px solid;
+}
+
+.block {
+  background-color: #95c5a3;
+}
+
+.items {
+  padding: 25px;
+  margin: 0;
+  text-align: center;
+}
+.item {
+  display: inline-block;
+
+  width: 15%;
+  min-height: 35px;
+  padding-top: 5px;
+  margin-right: 10px;
+  color: #fff;
+  background-color: #174b17;
+  border-radius: 10px;
+}
+.item:last-child {
+  margin-right: 0;
+}
+
+.item1:hover {
+  background-color: #2e652e;
+}
+
+.item1:hover:first-child {
+  text-decoration: underline;
+}
+.item1:hover:last-child {
+  color: gray;
+  text-decoration: underline wavy gray 2px;
+}
+
+.item2 {
+  border-bottom: 5px solid transparent;
+}
+
+.items2 li:active {
+  background-color: #90ab37;
+}
+
+.items2 li:active:first-of-type {
+  outline: 2px solid #174b17;
+  background-color: transparent;
+}
+.items2 li:active:last-of-type {
+  color: #174b17;
+  border-bottom: 5px solid #174b17;
+}
+
+.item-link1:target {
+  outline: 2px solid;
+  outline-color: #794f45;
+  opacity: 0.7;
+}
+.item-link2:focus {
+  color: #174b17;
+  background-color: rgb(209, 196, 14);
+}
+.item-link3:focus-visible {
+  color: #174b17;
+  background-color: rgb(209, 196, 14);
+}
+.items4 li {
+  color: black;
+}
+.items4 li:first-child {
+  background-color: rgb(209, 196, 14);
+}
+.items4 li:last-child {
+  background-color: rgb(229, 117, 12);
+}
+.items4 li:nth-of-type(even) {
+  background: #833ab4;
+  background: radial-gradient(circle, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+}
+.items4 li:nth-child(3) {
+  background-color: rgb(203, 196, 95);
+  outline: 2px solid rgb(229, 117, 12);
+}
+.items4 li:nth-of-type(5n) {
+  background-size: cover;
+  background-image: url(../img/ground.jpg);
+}
+.game {
+  margin: 0 auto;
+  margin-bottom: 50px;
+  max-width: 1000px;
+  height: 500px;
+  background-image: url(../img/sky.jpg);
+  background-size: cover;
+  cursor: url('../img/Astronaut_icon-icons.com_54211.png') 12 12, auto;
+}
+.parts {
+  position: relative;
+  margin-bottom: 30px;
+}
+.parts li {
+  position: absolute;
+}
+.parts li:not(.part1, .part10) {
+  background-color: rgb(183, 226, 237);
+  visibility: hidden;
+}
+.part1 {
+  width: 80px;
+  height: 80px;
+  top: 15px;
+  left: 10px;
+  background-image: url('../img/12.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.part2 {
+  height: 88px;
+  width: 10px;
+  top: 84px;
+  left: 78px;
+}
+.parts li:hover,
+.parts li:hover + li {
+  visibility: visible;
+}
+.part3 {
+  height: 15px;
+  width: 342px;
+  top: 170px;
+  left: 78px;
+}
+.part4 {
+  height: 150px;
+  width: 18px;
+  top: 170px;
+  left: 420px;
+}
+.part5 {
+  height: 20px;
+  width: 300px;
+  top: 320px;
+  left: 420px;
+}
+.part6 {
+  height: 60px;
+  width: 10px;
+  top: 338px;
+  left: 710px;
+}
+.part7 {
+  height: 10px;
+  width: 64px;
+  top: 388px;
+  left: 720px;
+}
+.part8 {
+  height: 50px;
+  width: 15px;
+  top: 398px;
+  right: 216px;
+}
+.part9 {
+  height: 10px;
+  width: 112px;
+  top: 438px;
+  right: 104px;
+}
+.part10 {
+  height: 80px;
+  width: 80px;
+  top: 405px;
+  right: 24px;
+  background-image: url('../img/1111.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.new-block {
+  margin: 30px;
+}
+.list-item {
+  color: #252b42;
+  font-family: Montserrat;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: 0.2px;
+}
+
+.list-item:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+.list-item::before {
+  content: '';
+  width: 32px;
+  height: 32px;
+  background: url('../img/check_green.svg') no-repeat center / cover;
+  vertical-align: middle;
+  margin-right: 15px;
+}
